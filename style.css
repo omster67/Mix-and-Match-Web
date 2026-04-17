@@ -13,9 +13,12 @@ h1{
     font-family: "Unica One";
     color: #008080;
     text-align: center;
+    background-color: navy;
+    margin: 0px;
+    padding: 5px;
 }
 
-div{
+.container{
     display: flex;  /* Display is flex so it can be side by side (Extra) */
     gap: 20px; /* Gap between content */
     justify-content: center; /* All items is center */
@@ -32,4 +35,11 @@ p{
     margin: 10px;
     color: #008080; /* Color Hex */
     font-family: "Unica One";
+}
+
+h2{
+    font-family: "Unica One";
+    color: #008080;
+    text-align: center;
+    background-color: navy;
 }
